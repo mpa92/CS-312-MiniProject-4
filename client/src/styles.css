@@ -1,0 +1,20 @@
+.app-container { max-width: 900px; }
+.card { border-radius: 12px; }
+.card.p-3, .card.p-4 { box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.muted { color: #6c757d; }
+.brand { font-weight: 700; letter-spacing: 0.2px; }
+.form-card { max-width: 800px; }
+.post-title { margin-bottom: 0.25rem; }
+.post-meta { font-size: 0.9rem; }
+.empty { color: #6c757d; text-align: center; padding: 2rem 0; }
+
+/* Light blue theme accents */
+body { background-color: #dfe9ff; }
+.navbar.bg-light { background-color: #d4e4ff !important; border: 1px solid #c4d8ff; box-shadow: 0 4px 14px rgba(13,110,253,0.08); }
+.brand { color: #0d6efd; }
+.card { border: 1px solid #d7e6ff; background-color: #f4f8ff; }
+.btn-primary { background-color: #3e8bff; border-color: #367ff0; }
+.btn-primary:hover { background-color: #2f78ef; border-color: #2a6ee0; }
+.btn-outline-primary { color: #2f78ef; border-color: #9ec4ff; }
+.btn-outline-primary:hover { background-color: #e6f0ff; border-color: #7fb1ff; }
+
